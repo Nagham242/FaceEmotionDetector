@@ -125,7 +125,7 @@ FaceEmotionDetector/
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/YOUR_USERNAME/FaceEmotionDetector.git
+   git clone https://github.com/Nagham242/FaceEmotionDetector.git
    cd FaceEmotionDetector
    ```
 
@@ -177,21 +177,9 @@ You can modify the scoring thresholds in the `classify_emotion()` function to tu
 
 ## 📊 Limitations
 
-- **Lighting Sensitivity**: Works best in well-lit environments
 - **Frontal Faces**: Optimized for front-facing camera angles
 - **Single Face**: Processes one face at a time
-- **Skin Tone**: Skin color detection may need adjustment for different skin tones
 
-## 🤝 Contributing
-
-Contributions are welcome! Feel free to:
-- Report bugs
-- Suggest new features
-- Submit pull requests
-
-## 📄 License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
 ## 🙏 Acknowledgments
 
